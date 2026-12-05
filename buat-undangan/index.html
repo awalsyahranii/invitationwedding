@@ -758,7 +758,7 @@ Detail acara, waktu, dan lokasinya bisa kamu cek langsung di link undangan ini y
 Kehadiran dan doa restumu sangat berarti buat kami. Sampai jumpa di hari bahagia kami! ✨`
         };
 
-        const STORAGE_KEY = 'wedding_generator_guests_v1';
+        const STORAGE_KEY = 'wedding_generator_guests_v2';
         let currentGuestList = [];
 
         // DOM Elements
@@ -842,10 +842,10 @@ Kehadiran dan doa restumu sangat berarti buat kami. Sampai jumpa di hari bahagia
                 let nama = rawNama.replace(/^[\[\(\{\<]+/, '').replace(/[\]\)\}\>]+$/, '').trim();
                 if (!nama) return;
 
-                // Buat link personal dengan format ?nama=
+                // Buat link personal dengan format ?to=
                 // Encode nama untuk URL (karakter & dan spasi didukung penuh)
                 const encodedNama = encodeURIComponent(nama).replace(/%20/g, '+');
-                const inviteUrl = `${baseUrl}/?nama=${encodedNama}`;
+                const inviteUrl = `${baseUrl}/?to=${encodedNama}`;
 
                 // Ganti [nama-tamu] dan [link-undangan] secara bersih & menyeluruh
                 // Mendukung variasi [nama-tamu], [nama], [[nama-tamu]], dll

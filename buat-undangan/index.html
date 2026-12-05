@@ -696,7 +696,7 @@
         <footer class="generator-footer">
             <p>Designed with love for our special day by <strong>KisahSAH</strong></p>
             <p style="margin-top: 6px;">
-                <a href="index.html" target="_blank"><i class="fa-solid fa-globe"></i> Buka Website Undangan Utama Baso &amp; Indah</a>
+                <a href="../index.html" target="_blank"><i class="fa-solid fa-globe"></i> Buka Website Undangan Utama Baso &amp; Indah</a>
             </p>
         </footer>
 
@@ -782,7 +782,7 @@ Kehadiran dan doa restumu sangat berarti buat kami. Sampai jumpa di hari bahagia
             
             // Default base url halaman utama
             const origin = window.location.origin;
-            const pathName = window.location.pathname.replace(/\/kirim-undangan.*$/i, '');
+            const pathName = window.location.pathname.replace(/\/(?:kirim-undangan|buat-undangan).*$/i, '');
             return (origin + pathName).replace(/\/+$/, '');
         }
 
